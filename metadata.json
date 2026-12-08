@@ -1,0 +1,6 @@
+{
+  "name": "DocuSheet — Document to Excel",
+  "description": "Scan or upload document photos to automatically extract Customer and Sender names, phone numbers, and addresses into a formatted Excel (.xlsx) spreadsheet on PC and Mobile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
